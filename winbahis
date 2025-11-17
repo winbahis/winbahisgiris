@@ -1,0 +1,6 @@
+git init
+echo "winbahis kazandırır" > README.md
+git add README.md
+git commit -m "Initial commit: Add winbahis kazandırır"
+git branch -M main
+git push -u origin main
